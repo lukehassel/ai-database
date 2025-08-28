@@ -7,24 +7,21 @@ Lightweight MongoDB-compatible server and test harness with C core and Python te
 - Python test suite in `tests/`
 - Makefile-based build
 
-## Build
+## Build & test (single command)
 ```bash
-make
+./run.sh
 ```
 
-Artifacts are placed in `build/` and runnable scripts in `release/bin/`.
-
-## Run tests
-```bash
-python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-python tests/run_comprehensive_tests.py
-```
+This script:
+- creates a venv and installs dependencies
+- builds the server with `make release`
+- starts the server
+- runs all tests under `tests/`
 
 ## Repository layout
 - `src/` C sources
 - `tests/` Python tests
-- `release/` convenience scripts and packaged layout
+- `release/` packaged layout (binaries in `release/bin/`)
 - `build/` compiled objects (ignored)
 
 ## License
