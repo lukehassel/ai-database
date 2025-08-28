@@ -1,0 +1,27 @@
+# Python dependencies for MongoDB Driver Tests
+# These are the minimum required packages for running the tests
+
+# Core testing framework
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# MongoDB compatibility (for comparison testing)
+pymongo>=4.0.0
+
+# Performance testing
+pytest-benchmark>=4.0.0
+
+# Type checking
+mypy>=1.0.0
+
+# Code formatting
+black>=23.0.0
+flake8>=6.0.0
+
+# Documentation
+sphinx>=6.0.0
+sphinx-rtd-theme>=1.0.0
+
+# Development tools
+ipython>=8.0.0
+jupyter>=1.0.0

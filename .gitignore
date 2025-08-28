@@ -1,0 +1,61 @@
+# OS/macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.env.*
+
+# C/C build artifacts
+/build/
+*.o
+*.a
+*.so
+*.out
+*.exe
+*.dSYM/
+
+# Logs
+logs/
+*.log
+*.pid
+server_debug.log
+server_output.log
+server_direct.log
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+
+# Data directories
+mongodb_data/
+release/logs/
+release/data/
+release/mongodb_data/
+
+# Releases/binaries
+release/bin/
+
+# Test artifacts
+*.coverage
+.coverage
+.pytest_cache/
+
+# Backups
+*~
+*.bak
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Misc
+Thumbs.db
+
+
