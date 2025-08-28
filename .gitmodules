@@ -1,0 +1,4 @@
+[submodule "src/btree"]
+	path = src/btree
+	url = https://github.com/lukehassel/btree
+	branch = stable
